@@ -7,7 +7,7 @@ legally reusable Myanmar cultural dataset (traditional clothing, thanaka, acheik
 festivals, architecture, daily life) with bilingual Burmese–English annotation and
 per-record license provenance, built for international AI image, video and multimodal research.
 
-- 🇲🇲 MACCI dataset: **9,998 public images** · **20,846 registry items** — https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset
+- 🇲🇲 MACCI dataset: **10,034 public images** · **20,882 registry items** — https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset
 - 🔬 Interests: Generative AI · Multimodal AI · Computer Vision · AI Video Generation · Cultural AI Representation · Burmese Language AI · Open Datasets
 - 🎓 MBA · B-Tech (IT) · BE (IT) · PMP · PhD candidate · Founder, Yellow Institute
 - 💼 Background: HR Tech & Digital Transformation
