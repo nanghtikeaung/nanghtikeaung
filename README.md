@@ -18,7 +18,7 @@ per-record license provenance, built for international AI image, video and multi
 - Hugging Face: https://huggingface.co/nanghtikeaung
 - LinkedIn: https://www.linkedin.com/in/nanghtikeaung
 - Facebook: https://facebook.com/myanmarbusiness
-- Zenodo DOI (reserved, publication pending): 10.5281/zenodo.25744373
+- Zenodo DOI: [10.5281/zenodo.25744373](https://doi.org/10.5281/zenodo.25744373)
 
 > Only assets whose license permits collection and redistribution enter MACCI.
 > Third-party images remain under their original licenses; no ownership of Myanmar
